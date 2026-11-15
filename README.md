@@ -1,4 +1,4 @@
-<img width="918" height="816" alt="image" src="https://github.com/user-attachments/assets/7037ed2f-4935-4ad4-b251-fa8ab6c63097" /># IndiaKart-Ecommerce-Analytics
+# IndiaKart-Ecommerce-Analytics
 Worked on an e-commerce data analytics project to analyze sales performance, customer behavior, product trends, and business performance. Combined and analyzed data, performed data cleaning and EDA, created 10 visualizations and 10 (KPIs). Developed interactive Power BI dashboards to present meaningful insights and support data-driven decisions.
 # IndiaKart – E-Commerce Analytics Project
 
